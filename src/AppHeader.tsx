@@ -18,8 +18,7 @@ export function AppHeader({ activeTab, onTabChange }: Props) {
           <UtensilsCrossed size={18} />
         </div>
         <div>
-          <h1 className="text-2xl font-black tracking-tight uppercase italic leading-none text-stone-900">The Slate</h1>
-          <p className="text-[10px] font-bold tracking-[0.4em] uppercase text-stone-400 mt-1">Modular v12.0</p>
+          <h1 className="text-2xl font-black tracking-tight uppercase italic leading-none text-stone-900">MealBoard</h1>
         </div>
       </div>
 

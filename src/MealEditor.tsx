@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { X, ChevronRight, Sparkles } from 'lucide-react';
+import { X, ChevronRight } from 'lucide-react';
 import { GRID_ROWS, EFFORT_LEVELS } from '@/src/constants';
 import { useLibrary } from '@/src/LibraryContext';
 import { useMealPlan } from '@/src/MealPlanContext';
@@ -75,10 +75,9 @@ export function MealEditor({ slot, onClose }: Props) {
                   <button
                     key={meal.id}
                     onClick={() => pickLibraryItem(meal.id, meal.effort)}
-                    className="flex items-center justify-between p-4 rounded-2xl border bg-white border-stone-100 text-stone-800 hover:border-black transition-all"
+                    className="flex items-center p-4 rounded-2xl border bg-white border-stone-100 text-stone-800 hover:border-black transition-all cursor-pointer"
                   >
                     <span className="font-bold text-base">{meal.name}</span>
-                    <Sparkles size={14} className="text-stone-200" />
                   </button>
                 ))}
               </div>
