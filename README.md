@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MealBoard
 
-## Getting Started
+Stop staring at the fridge wondering what to cook. MealBoard is a weekly meal planner that helps you think about food once — and then just execute.
 
-First, run the development server:
+Plan your whole week in a grid, build a library of your go-to meals, and get a ready-to-send grocery list without lifting a finger.
+
+![Demo](public/demo.gif)
+
+## What it does
+
+- **Plan your week** — A clean 7-day grid with breakfast, lunch, and dinner. Click any slot to assign a meal. Today's column is highlighted so you always know where you are.
+- **Build a meal library** — Save your favourite recipes as blueprints with their ingredients, effort level, and category. They show up instantly when planning.
+- **Get your grocery list** — The app aggregates every ingredient across the week, scaled by portions. Hit copy and paste it straight into your delivery app.
+- **Track cooking effort** — Tag meals as Ready-to-eat, Cook from scratch, or Batch cook. The grid colours tell you at a glance what kind of week you've planned.
+- **Scale portions** — Cooking for two on Tuesday but solo on Thursday? Set portions per slot and the grocery math just works.
+
+## Coming soon
+
+- Navigate between weeks and copy plans forward
+- Nutritional tracking — macros per meal, daily and weekly totals
+
+## Stack
+
+Next.js 16 · React 19 · TypeScript · Tailwind CSS v4
+
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open [http://localhost:3000](http://localhost:3000).
